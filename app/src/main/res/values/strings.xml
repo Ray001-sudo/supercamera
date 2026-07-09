@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SuperCamera Engine</string>
+    <string name="rec_start">REC</string>
+    <string name="rec_stop">STOP</string>
+    <string name="toggle_denoise">Denoise</string>
+    <string name="toggle_lut">Film LUT</string>
+    <string name="toggle_grain">Grain</string>
+    <string name="toggle_blur">Bg Blur</string>
+    <string name="toggle_track">Track</string>
+    <string name="permission_rationale">Camera and microphone access are required to record.</string>
+</resources>
