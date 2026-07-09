@@ -97,3 +97,5 @@ list of things to verify on first hardware bring-up rather than assume:
 - `presentation/` — Compose UI, `CameraViewModel`, `CapturePipeline` wiring.
 - `cpp/` — NEON template tracker (`native_tracker.cpp`, `neon_utils.h`).
 - `assets/shaders/` — GLSL 300 es.
+
+# Triggering fresh build instance
